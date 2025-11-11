@@ -1,0 +1,552 @@
+body{
+    background-color: #060606 !important
+}
+ul .nav-item{
+    margin-right: 34px;
+}
+ul .nav-item a{
+    color: #fff !important;
+}
+
+.header .image-header{
+    height: 100%;
+    max-width: 100%;
+    width: 100%;
+}
+.header .text-header .header-big{
+    font-size: 70px;
+    font-family: "Great Vibes";
+}
+.header .text-header .header-info{
+    font-size: 53px;
+    font-family: "Cantata One";
+    line-height: 1;
+}
+.header .text-header .header-praghraf{
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: 300;
+    font-size: 20px;
+}
+
+.header-btn button{
+    background-color: #d3320f !important;
+    margin-top: 10px;
+    border-radius: 0;
+    width: 260px;
+    padding: 20px;
+}
+.header-btn button:hover{
+    background-color: #441005 !important;
+}
+.header-btn p{
+    font-size: 16px;
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: bold;
+    margin: 0;
+}
+.aboutUsContainer{
+    margin-top: 50px;
+}
+.aboutUsContainer h1{
+    margin-left: 25px;
+    font-size: 70px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+}
+.aboutUsContainer .image-about img{
+    max-width: 38rem;
+    filter: grayscale(100%);
+}
+.aboutUsContainer .about-info{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 42px;
+    padding-bottom: 80px;
+}
+.aboutUsContainer .about-info-text{
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+    width: 48%;
+    padding-right: 0px;
+    overflow-y: visible;
+    max-height: none;
+    min-height: auto;
+    height: 100%;
+    letter-spacing: 0.03em;
+    font-family: Catamaran;
+    color: var(--thm-color1, #fff);
+    line-height: 1.6;
+    font-weight: 300;
+    font-size: 16px;
+    margin-left: 25px;
+}
+.ourteamContainer{
+    margin-top: 80px;
+}
+.ourteamContainer h1{
+    margin-left: 25px;
+    font-size: 62px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+}
+.ourteamContainer .ourteam-infoContainer{
+    margin-left: 77px;
+    margin-top: 69px;
+}
+.ourteamContainer .ourteam-infoContainer .our-team-info-image {
+  margin: 0 20px;
+}
+.ourteamContainer .ourteam-infoContainer .our-team-info-image img{
+    max-width: 400px;
+    filter: grayscale(100%);   
+    
+}
+.ourteamContainer .ourteam-infoContainer .our-team-info-text h3{
+    margin-top: 10px;
+    font-size: 35px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+    text-transform: uppercase;
+}
+.ourteamContainer .ourteam-infoContainer .our-team-info-text p{
+    color: #fff;
+   
+}
+.ourteamContainer .ourteam-infoContainer .our-team-info-text{
+    margin: 0 20px;
+}
+.ourteamContainer .our-team-info-btn button{
+    max-width: 100%;
+    width: 239px;
+    padding: 15px;
+    margin-top: 70px;
+    border-radius: 0;
+    background-color: #d3320f !important;
+}
+.ourteamContainer .our-team-info-btn p{
+    font-size: 16px;
+    text-transform: uppercase;
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: bold;
+    margin: 0;
+
+}
+.ourteamContainer .our-team-info-btn button:hover{
+    background-color: #441005 !important;
+}
+
+.gallaryContainer {
+  width: 100%;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.gallaryContainer .gallary-text {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 70px;
+  color: var(--thm-color1, #fff);
+  font-family:Cantata One ;
+  text-transform: uppercase;
+    margin-top: 60px;
+    margin-bottom: 40px;
+
+}
+
+.gallaryContainer  .tatto-gallary {
+  display: flex;
+  transition: transform 0.5s ease;
+  overflow-x: auto; 
+}
+
+.gallaryContainer  .artist {
+  flex: 0 0 auto;
+  width: 300px; 
+  margin-right: 20px;
+  text-align: center;
+}
+
+.gallaryContainer .artist img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.gallaryContainer .artist-titleContainer ul{
+    list-style: none;
+    align-items: center;
+    justify-content: space-around;
+}
+.gallaryContainer .artist-title{
+    font-size: 30px;
+    color: var(--thm-color1, #fff);
+    font-weight: 400;
+    transition-duration: 500ms;
+    font-family: "Cantata One";
+    line-height: 1.4;
+    border-top: 1px solid rgba(0, 0, 0, 0);
+    border-bottom: 1px solid rgba(0, 0, 0, 0);
+    text-transform: uppercase;
+}
+
+.newsletter{
+    background-color: #27292c; 
+    padding: 30px;
+    margin-top: 70px;
+}
+
+.newsletter-info-text h2{
+    font-size: 70px;
+    font-family: "Great Vibes";
+    color: var(--thm-color1, #fff);
+    margin-right: 260px;
+}
+.newsletter-info-text span{
+     font-size: 16px;
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 45px;
+    margin-left: 60px;
+}
+.newsletter-info-input  input{
+    border: none;
+    padding: 25px;
+    width: 530px;
+    color: #0e0e0e !important;
+}
+
+.newsletter-info-input button{
+    background-color: #d3320f !important;
+    position: relative;
+    right: 110px;
+    width: 100px;
+    padding: 12px;
+    border: none;
+    color: #fff;
+    font-family: Catamaran;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.appointmentTabContainer{
+    margin-top: 60px;
+}
+
+.appointmentTabContainer .appointmentheader h1{
+    text-transform: uppercase;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+    font-size: 70px;
+
+}
+.appointmentTabContainer .appointmentheaderInfoContainer{
+     display: flex;
+     flex-wrap: wrap;
+    gap: 20px; 
+    justify-content: center; 
+    margin-top: 20px; 
+}
+
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo{
+    background-color: #242424;
+    width: 100%;
+    max-width: 405px;
+    margin-left: 35px;
+    padding: 24px;
+    margin-top: 30px;
+}
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo:hover{
+    background-color: #27292c;
+}    
+
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo ul{
+      list-style: none;
+}
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo li{
+    color: #ffffff;
+    position: relative;
+    top: 20px;
+    font-size: 50px;
+}
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo h2{
+    font-size: 30px;
+    margin-top: 10px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+     text-transform: uppercase;
+}
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo p{
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: 300;
+    font-size: 16px;
+}    
+.appointmentTabContainer .appointmentheaderInfoContainer .appointmentheaderInfo .shower-scorrol {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    font-size: 22px;
+    padding-right: 6px;
+    overflow-y: auto;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    max-height: 84px;  
+}
+
+.reviewsContainer h1{
+    font-size: 62px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+    text-transform: uppercase;
+    margin-top: 90px;
+}
+
+.reviewsContainer .reviewsInfoContainer{
+    display: flex;
+    justify-content: center;
+    margin-left: 76px;  
+    margin-top: 55px; 
+}
+.reviewsContainer  .reviewsInfoContainer img{
+    max-width: 180px;
+    width: 100%;
+}
+
+.reviewsContainer  .reviewsInfoContainer .reviewsInfoText{
+    background-color: #242424;
+    width: 100%;
+    max-width: 340px;
+    list-style: none;
+    margin-right: 35px;
+    padding: 8px;
+    
+}
+
+.reviewsContainer .reviewsInfoContainer .reviewsInfoText p{
+    color: var(--thm-color1, #fff);
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.reviewsContainer .reviewsInfoContainer .reviewsInfoText h2{
+    font-size: 21px;
+    margin-top: 10px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One";
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.reviewsContainer .reviewsInfoContainer .reviewsInfoText .slider-scorrol{
+    padding-right: 7px;
+    overflow-y: auto;
+    font-size: 14px;
+    min-height: 135px;
+    max-height: 134px;
+    letter-spacing: 0.03em;
+    margin-top: 19px;
+}
+
+.contactContainer h1{
+    color: var(--thm-color1, #fff);
+    font-family: Catamaran;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 60px;
+    margin-left: 70px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.contactContainer h1 #ckid17019406275310{
+    font-size: 80px;
+    font-family: "Great Vibes";
+    text-transform: none;
+    font-style: italic;
+}
+
+.contactContainer .contactContainerinfo{
+    display: flex;
+}
+.contactContainer .contactContainerinfo img{
+     width: 100%;
+    max-width: 35rem;
+    margin-left: 75px;
+}
+.contactContainer .contactContainerinfo .contactInfotext{
+     background-color: #242424;  
+     width: 45%; 
+}
+.contactContainer .contactContainerinfo .contactInfotext .contactInfoinner{
+    margin-left: 65px;
+    margin-top: 50px;
+}
+.contactInput textarea , input{
+    width: 537px;
+    border-left-width: 0px;
+    border-top-width: 0px;
+    border-right-width: 0px;
+    border-left-style: solid;
+    border-right-style: solid;
+    border-top-style: solid;
+    background-color: rgba(0, 0, 0, 0);
+    box-shadow: none;
+    border-bottom-color: var(#4c4c4c, #fff);
+    color: var(--thm-color1, #fff);
+    font-size: 16px !important;
+    font-family: Catamaran !important;
+    padding: 5px 10px 5px 0px;
+    height: 66px;
+}
+
+ .contactInfoinner button{
+    max-width: 100%;
+    width: 100px;
+    padding: 15px;
+    margin-top: 70px;
+    color: #ffff;
+    border-radius: 0px; 
+    background-color: #d3320f !important;
+}
+
+footer {
+    margin-top: 115px;
+    background-color: #242424; 
+    padding: 40px 20px; 
+    color: var(--thm-color1, #fff);
+}
+
+.footerContainer {
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+
+.footerContainerInfo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px; 
+    padding-top: 50px;
+    border-top: 1px solid #4c4c4c;
+}
+
+
+.footerContainerInfo1 {
+    flex: 1 1 250px;
+}
+.mylogo-footer {
+    font-size: 36px;
+    font-family: "Great Vibes", cursive;
+    margin-left: 15px;
+    color: var(--thm-color1, #fff);
+    display: inline-block;
+}
+.footerContainerInfo1 p {
+    margin-top: 15px;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 300px;
+}
+
+
+.footerContainerInfo2 {
+    flex: 1 1 300px;
+    background-color: #242424;
+    padding: 40px 20px;
+    border-radius: 8px;
+}
+.footerContainerInfo2 h1 {
+    font-size: 24px;
+    color: var(--thm-color1, #fff);
+    font-family: "Cantata One", cursive;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.footercontactInput textarea,
+.footercontactInput input {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-bottom: 2px solid #4c4c4c;
+    background-color: transparent;
+    font-family: "Catamaran", sans-serif;
+    font-size: 14px;
+    color: #fff;
+    border-radius: 4px;
+}
+.footercontactInput textarea::placeholder,
+.footercontactInput input::placeholder {
+    color: #aaa;
+}
+
+
+.footerContainerInfo3 {
+    flex: 1 1 200px;
+    display: flex;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+.footerBtnText {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.footerBtnText a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--thm-color1, #fff);
+    font-size: 14px;
+    font-family: "Catamaran", sans-serif;
+}
+.footerBtnText a:hover {
+    color: #ee7676;
+}
+
+.footersocialContainer {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+.footersocialContainer i {
+    font-size: 28px;
+    transition: color 0.3s;
+}
+.footersocialContainer i:hover {
+    color: #ee7676;
+}
+
+
+@media (max-width: 992px) {
+    .footerContainerInfo {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footerContainerInfo1,
+    .footerContainerInfo2,
+    .footerContainerInfo3 {
+        flex: 1 1 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+    .footerContainerInfo1 p {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    .footerContainerInfo2 {
+        padding: 20px;
+    }
+    .footerContainerInfo3 {
+        margin-top: 30px;
+    }
+}
